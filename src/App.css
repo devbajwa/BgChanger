@@ -1,0 +1,32 @@
+#root {
+  text-align: center;
+}
+
+.app {
+  min-height: 100vh;
+  min-width: 100vw;
+}
+
+.bar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  font-size: 2rem;
+}
+
+.row {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 2rem;
+}
+
+h1{
+  margin: 0;
+  padding-top: 2rem;
+}
+
+button {
+  border: 1px dashed #fff;
+}
